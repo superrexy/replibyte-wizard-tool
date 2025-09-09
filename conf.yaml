@@ -1,0 +1,9 @@
+# Replibyte
+encryption_key: S%40tsindo1234
+source:
+  connection_uri: "postgresql://postgres@localhost:5432/db_book"
+datastore:
+  local_disk:
+    dir: "./dumps"
+destination:
+  connection_uri: postgresql://postgres@localhost:5432/db_book
